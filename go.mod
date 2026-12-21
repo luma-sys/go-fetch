@@ -1,6 +1,6 @@
 module github.com/luma-sys/go-fetch
 
-go 1.26
+go 1.27.5
 
 require github.com/moul/http2curl v1.0.0
 
